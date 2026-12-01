@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/pageStyles.css">
+    <link rel="stylesheet" href="../styles/booking.css">
+    <title>Book Your Trail | Mountain Trails</title>
+</head>
+<body>
+    <div class="PageLayout">
+        <nav class="NavSection">
+            <div class="logo">
+                <a href="./index.html">
+                    <img src="../images/logo.png" alt="Logo">
+                </a>
+            </div>
+            <div class="Items">
+                <a href="./about.html">About</a>
+                <a href="./trail.html">Trails</a>
+                <a href="./gallery.html">Gallery</a>
+                <a href="./blog.html">Blog</a>
+                <a href="./contact.html">Contact</a>
+            </div>
+            <div class="LogIn">
+                <a href="./login.html">Log In</a>
+            </div>
+        </nav>
+        <div class="PageInfo">
+            <span>TRAIL RESERVATION</span>
+            <h2>Reserve Your Mountain Adventure</h2>
+            <p>
+                Fill in your personal details and preferred hiking date below.
+                Our certified mountain guides will confirm your spot and send your trail preparation kit.
+            </p>
+        </div>
+        <section class="BookingSection">
+            <div class="BookingContainer">
+                <form class="BookingForm" action="#confirmation" method="get">
+                    <h3>Hiker Information</h3>
+                    <p class="FormSubtitle">All fields marked with * are required to secure your reservation.</p>
+
+                    <div class="FormRow">
+                        <div class="FormGroup">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" placeholder="e.g. Hasan" required>
+                        </div>
+                        <div class="FormGroup">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" placeholder="e.g. Shahrour" required>
+                        </div>
+                    </div>
+                    <div class="FormRow">
+                        <div class="FormGroup">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                        </div>
+                        <div class="FormGroup">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+961 70 000 000" required>
+                        </div>
+                    </div>
+                    <h3 class="SectionDividerTitle">Trip & Schedule Details</h3>
+                    <div class="FormRow">
+                        <div class="FormGroup">
+                            <label for="trailSelect">Select Trail *</label>
+                            <select id="trailSelect" name="trailSelect" required>
+                                <option value="" disabled selected>Choose a destination...</option>
+                                <option value="alpine">Alpine Adventure — Swiss Alps (Moderate, 5h)</option>
+                                <option value="escape">Mountain Escape — Dolomites (Easy, 3h)</option>
+                                <option value="summit">Summit Challenge — Mount Elbrus (Challenging, 8h)</option>
+                                <option value="patagonia">Patagonia Adventure — Argentina (Challenging, 7h)</option>
+                                <option value="himalaya">Himalayan Journey — Nepal (Moderate, 6h)</option>
+                                <option value="banff">Lake View Trail — Banff (Easy, 3h)</option>
+                                <option value="fuji">Fuji Mountain Climb — Japan (Challenging, 8h)</option>
+                                <option value="coastal">Coastal Walk — Santorini (Easy, 2h)</option>
+                                <option value="grindelwald">Green Valley Trail — Switzerland (Moderate, 4h)</option>
+                                <option value="volcanic">Volcanic Adventure — Iceland (Challenging, 6h)</option>
+                                <option value="atlas">Atlas Mountain Trek — Morocco (Moderate, 5h)</option>
+                                <option value="forest">Forest Escape — Dolomites (Easy, 3h)</option>
+                            </select>
+                        </div>
+                        <div class="FormGroup">
+                            <label for="trailDate">Preferred Date *</label>
+                            <input type="date" id="trailDate" name="trailDate" required>
+                        </div>
+                    </div>
+                    <div class="FormRow">
+                        <div class="FormGroup">
+                            <label for="guests">Number of Hikers *</label>
+                            <input type="number" id="guests" name="guests" min="1" max="15" value="1" required>
+                        </div>
+                        <div class="FormGroup">
+                            <label for="experience">Experience Level *</label>
+                            <select id="experience" name="experience" required>
+                                <option value="beginner">Beginner (First-time hiker)</option>
+                                <option value="intermediate" selected>Intermediate (Occasional hiker)</option>
+                                <option value="advanced">Advanced (Experienced mountaineer)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="FormGroup">
+                        <label for="notes">Special Requests or Medical Notes</label>
+                        <textarea id="notes" name="notes" rows="4" placeholder="Let us know about dietary restrictions, gear rental needs, or emergency contact details..."></textarea>
+                    </div>
+                    <div class="FormActions">
+                        <a href="./trail.html" class="BackButton">← Back to Trails</a>
+                        <button type="submit" class="SubmitButton">Confirm Reservation</button>
+                    </div>
+                </form>
+                <aside class="BookingSidebar">
+                    <div class="SidebarCard">
+                        <span class="Badge">GUIDED EXPERIENCE</span>
+                        <h3>What's Included</h3>
+                        <ul class="IncludedList">
+                            <li>Certified local mountain guide</li>
+                            <li>Safety briefing & first-aid support</li>
+                            <li>Trail map & hydration checkpoints</li>
+                            <li>Small group sizes (max 15 hikers)</li>
+                            <li>Free rescheduling up to 48h prior</li>
+                        </ul>
+                        <div class="SidebarDivider"></div>
+                        <div class="HelpBox">
+                            <h4>Need Custom Group Booking?</h4>
+                            <p>Reach out directly to our basecamp team for private tours and equipment packages.</p>
+                            <p class="HelpContact">📞 +961 81 044 775</p>
+                            <p class="HelpContact">✉️ info@mountaintrails.com</p>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+            <div class="ConfirmationMessage" id="confirmation">
+                <div class="ConfirmationBox">
+                    <span class="CheckIcon">✓</span>
+                    <h3>Reservation Request Sent!</h3>
+                    <p>Thank you for booking with Mountain Trails. We have received your details and will confirm your trail date via email shortly.</p>
+                    <a href="./index.html" class="SubmitButton">Return Home</a>
+                </div>
+            </div>
+        </section>
+    </div>
+    <footer class="Footer" id="contact">
+        <div class="FooterContainer">
+            <div class="FooterBrand">
+                <img src="../images/logo.png" alt="Mountain Trails Logo">
+                <p>
+                    Discover new heights, explore beautiful landscapes
+                    and create unforgettable memories with Mountain Trails.
+                </p>
+            </div>
+            <div class="FooterLinks">
+                <h3>Quick Links</h3>
+               <a href="./about.html">About</a>
+                    <a href="./trail.html">Trails</a>
+                    <a href="./gallery.html">Gallery</a>
+                    <a href="./blog.html">Blog</a>
+            </div>
+            <div class="FooterContact">
+                <h3>Contact Us</h3>
+                <p>Email: info@mountaintrails.com</p>
+                <p>Phone: +961 81 044 775</p>
+                <p>Location: UA, Baabda</p>
+                <a href="./booking.html"
+                 class="Button" 
+                 style="margin-top: 8px; 
+                 padding: 10px 18px; 
+                 font-size: 14px;">Book a Trail Date</a>
+            </div>
+            <div class="FooterSocial">
+                <h3>Follow Us</h3>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">TikTok</a>
+            </div>
+        </div>
+        <div class="FooterBottom">
+            <p>© 2026 Mountain Trails. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

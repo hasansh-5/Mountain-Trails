@@ -1,0 +1,148 @@
+.BlogContainer {
+    max-width: 1320px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 48px 5% 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+.FeaturedPost {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    background-color: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+    border: 1px solid #e5e7eb;
+}
+.FeaturedImage img {
+    width: 100%;
+    height: 100%;
+    min-height: 360px;
+    object-fit: cover;
+    display: block;
+}
+.FeaturedContent {
+    padding: 42px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 14px;
+}
+.PostCategory {
+    color: #c92c1d;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+.FeaturedContent h2 {
+    font-size: 30px;
+    font-weight: 800;
+    color: #183b40;
+    line-height: 1.25;
+}
+.FeaturedContent p {
+    font-size: 15px;
+    color: #4b5563;
+    line-height: 1.7;
+}
+.PostMeta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #6b7280;
+}
+.ReadMoreBtn {
+    align-self: flex-start;
+    margin-top: 8px;
+    padding: 12px 22px;
+    background-color: #e33828;
+    color: white;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+.ReadMoreBtn:hover {
+    background-color: #c92c1d;
+    transform: translateY(-2px);
+}
+.BlogGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px;
+}
+.BlogCard {
+    background-color: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s;
+}
+.BlogCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.1);
+}
+.BlogCard img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+.BlogCardBody {
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 10px;
+}
+.BlogCardBody h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #183b40;
+    line-height: 1.35;
+}
+.BlogCardBody p {
+    font-size: 14px;
+    color: #4b5563;
+    line-height: 1.65;
+    flex: 1;
+}
+.ReadLink {
+    margin-top: 6px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #e33828;
+    transition: 0.2s;
+}
+.ReadLink:hover {
+    color: #183b40;
+}
+@media (max-width: 960px) {
+    .FeaturedPost {
+        grid-template-columns: 1fr;
+    }
+    .FeaturedImage img {
+        min-height: 260px;
+    }
+    .BlogGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media (max-width: 640px) {
+    .FeaturedContent {
+        padding: 28px 22px;
+    }
+    .FeaturedContent h2 {
+        font-size: 24px;
+    }
+    .BlogGrid {
+        grid-template-columns: 1fr;
+    }
+}

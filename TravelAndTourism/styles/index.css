@@ -1,0 +1,134 @@
+
+.HomeStyle {
+width: 100%;
+min-height: 100vh;
+background-image: url("../images/mountins 1.avif");
+background-size: cover;
+background-position: center;
+display: flex;
+flex-direction: column;
+}
+.HeroContent {
+flex: 1;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+padding: 40px 20px;
+color: white;
+}
+.HeroContent h1 {
+font-size: 84px;
+font-weight: 800;
+line-height: 1.05;
+margin-bottom: 24px;
+}
+.HeroContent p {
+max-width: 650px;
+font-size: 18px;
+line-height: 1.6;
+color: rgba(255, 255, 255, 0.9);
+margin-bottom: 32px;
+}
+.Button {
+display: inline-block;
+padding: 14px 32px;
+background-color: #e33828;
+color: white;
+font-size: 16px;
+font-weight: 600;
+border-radius: 6px;
+transition: 0.3s;
+}
+.Button:hover {
+background-color: #c92c1d;
+transform: translateY(-2px);
+}
+.PopularTrails {
+padding: 90px 7%;
+background-color: #183b40;
+text-align: center;
+}
+.SectionHeader {
+max-width: 650px;
+margin: 0 auto 50px;
+}
+.SectionHeader span {
+color: #c92c1d;
+font-size: 13px;
+font-weight: 800;
+letter-spacing: 2px;
+}
+.SectionHeader h2 {
+font-size: 38px;
+color: white;
+margin: 15px 0;
+}
+.SectionHeader p {
+font-size: 16px;
+line-height: 1.7;
+color: #777;
+}
+.ViewAll {
+margin-top: 45px;
+}
+.ViewAll a {
+display: inline-block;
+padding: 13px 30px;
+border: 1px solid #183b40;
+color: #183b40;
+border-radius: 6px;
+font-weight: 700;
+transition: 0.3s;
+}
+.ViewAll a:hover {
+background-color: #183b40;
+color: white;
+}
+@media (max-width: 900px) {
+.TrailContainer {
+    grid-template-columns: repeat(2, 1fr);
+}
+}
+@media (max-width: 768px) {
+.NavSection {
+    padding: 16px 5%;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.logo,
+.LogIn {
+    flex: 1;
+}
+.Items {
+    order: 3;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.Items a {
+    font-size: 15px;
+}
+.logo img {
+    width: 90px;
+}
+.LogIn a {
+    font-size: 17px;
+}
+.HeroContent h1 {
+    font-size: 48px;
+}
+.HeroContent p {
+    font-size: 16px;
+}
+}
+@media (max-width: 600px) {
+.TrailContainer {
+    grid-template-columns: 1fr;
+}
+.SectionHeader h2 {
+    font-size: 30px;
+}
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In - Mountain Trails</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/pageStyles.css">
+    <link rel="stylesheet" href="../styles/login.css">
+</head>
+<body>
+    <div class="PageLayout">
+        <nav class="NavSection">
+            <div class="logo">
+                <a href="./index.html">
+                    <img src="../images/logo.png" alt="Logo">
+                </a>
+            </div>
+            <div class="Items">
+                  <a href="./about.html">About</a>
+                <a href="./trail.html">Trails</a>
+                <a href="./gallery.html">Gallery</a>
+                <a href="./blog.html">Blog</a>
+                <a href="./contact.html">Contact</a>
+            </div>
+            <div class="LogIn">
+                <a href="./login.html">Log In</a>
+            </div>
+        </nav>
+        <main class="LoginSection">
+            <div class="LoginCard">
+                <span class="LoginTag">WELCOME BACK</span>
+                <h1>Log In to Your Account</h1>
+                <p>Access your saved trails, upcoming hikes, and expedition bookings.</p>
+
+                <form action="./index.html" class="LoginForm">
+                    <div class="FormGroup">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                    </div>
+                    <div class="FormGroup">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="••••••••" required>
+                    </div>
+                    <div class="FormOptions">
+                        <label class="RememberMe">
+                            <input type="checkbox" name="remember"> Remember me
+                        </label>
+                        <a href="#forgot" class="ForgotLink">Forgot password?</a>
+                    </div>
+                    <button type="submit" class="LoginSubmit">Log In</button>
+                </form>
+                <p class="SignupPrompt">Don't have an account? <a href="#signup">Sign Up</a></p>
+            </div>
+        </main>
+        <footer class="Footer">
+            <div class="FooterContainer">
+                <div class="FooterBrand">
+                    <img src="../images/logo.png" alt="Logo">
+                    <p>Guided mountain expeditions, scenic trails, and unforgettable outdoor adventures across the world's highest peaks.</p>
+                </div>
+                <div class="FooterLinks">
+                    <h3>Explore</h3>
+                  <a href="./about.html">About</a>
+                    <a href="./trail.html">Trails</a>
+                    <a href="./gallery.html">Gallery</a>
+                    <a href="./blog.html">Blog</a>
+                </div>
+                <div class="FooterContact">
+                    <h3>Contact</h3>
+                     <p>Email: info@mountaintrails.com</p>
+            <p>Phone: +961 81 044 775</p>
+            <p>Location: UA,Baabda </p>
+                </div>
+                <div class="FooterSocial">
+                    <h3>Follow Us</h3>
+                    <a href="#">Instagram</a>
+                    <a href="#">YouTube</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+            <div class="FooterBottom">
+                <p>&copy; 2026 Mountain Trails. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

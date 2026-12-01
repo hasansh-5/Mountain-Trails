@@ -1,0 +1,151 @@
+.GalleryLookbook {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 50px 5% 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+}
+.SectionLabel {
+    display: inline-block;
+    color: #c92c1d;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+.FilmstripTop {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 22px;
+}
+.FilmstripTop h3 {
+    font-size: 28px;
+    font-weight: 800;
+    color: #183b40;
+}
+.ScrollHint {
+    font-size: 13px;
+    font-weight: 700;
+    color: #6b7280;
+}
+.FilmstripTrack {
+    display: flex;
+    gap: 22px;
+    overflow-x: auto;
+    padding-bottom: 14px;
+    scroll-snap-type: x mandatory;
+}
+.FilmFrame {
+    flex: 0 0 380px;
+    scroll-snap-align: start;
+    background-color: white;
+    padding: 12px;
+    border-radius: 14px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.05);
+}
+.FilmFrame img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    margin-bottom: 12px;
+}
+.FrameMeta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 0 4px 4px;
+}
+.FrameMeta strong {
+    font-size: 12px;
+    font-weight: 800;
+    color: #183b40;
+    letter-spacing: 0.5px;
+}
+.FrameMeta span {
+    font-size: 13px;
+    color: #6b7280;
+}
+.EditorialRows {
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+}
+.EditorialItem {
+    display: flex;
+    align-items: center;
+    gap: 44px;
+    padding-top: 48px;
+    border-top: 1px solid #e5e7eb;
+}
+.EditorialItem.ReverseRow {
+    flex-direction: row-reverse;
+}
+.EditorialPhoto {
+    flex: 1.25;
+}
+.EditorialPhoto img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+    display: block;
+}
+.EditorialText {
+    flex: 1;
+}
+.EditorialText h3 {
+    font-size: 28px;
+    font-weight: 800;
+    color: #183b40;
+    margin-bottom: 14px;
+    line-height: 1.25;
+}
+.EditorialText p {
+    font-size: 15px;
+    color: #4b5563;
+    line-height: 1.75;
+    margin-bottom: 18px;
+}
+.PhotoSpecs {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #183b40;
+}
+@media (max-width: 860px) {
+    .EditorialItem,
+    .EditorialItem.ReverseRow {
+        flex-direction: column;
+        gap: 24px;
+    }
+    .EditorialPhoto,
+    .EditorialText {
+        width: 100%;
+    }
+    .EditorialPhoto img {
+        height: 280px;
+    }
+}
+@media (max-width: 600px) {
+    .FilmstripTop {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .FilmFrame {
+        flex: 0 0 290px;
+    }
+    .FilmFrame img {
+        height: 200px;
+    }
+}

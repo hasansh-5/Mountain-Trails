@@ -1,0 +1,114 @@
+.TrailContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    max-width: 1200px;
+    margin: auto;
+}
+.TrailCard {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    min-width: 0;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.03);
+    transition: 0.3s;
+    border: 2px solid #eee;
+}
+.TrailCard:has(.Difficulty.Easy) {
+    border-color: #34834b;
+}
+.TrailCard:has(.Difficulty:not(.Easy):not(.Hard)) {
+    border-color: #bd7925;
+}
+.TrailCard:has(.Difficulty.Hard) {
+    border-color: #c92c1d;
+}
+.TrailCard:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+.TrailCard img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+.TrailInfo {
+    padding: 18px;
+}
+.Difficulty {
+    display: inline-block;
+    padding: 5px 10px;
+    background-color: #fff0dc;
+    color: #bd7925;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+.Difficulty.Easy {
+    background-color: #e3f4e8;
+    color: #34834b;
+}
+.Difficulty.Hard {
+    background-color: #fde6e4;
+    color: #c92c1d;
+}
+.TrailInfo h3 {
+    margin: 10px 0 6px;
+    font-size: 20px;
+    color: #183b40;
+}
+.TrailLocation {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+.TrailDetails {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    color: #555;
+    font-size: 13px;
+}
+.ExploreButton {
+    display: inline-block;
+    margin-top: 14px;
+    color: #183b40;
+    font-weight: 700;
+    transition: 0.3s;
+}
+.ViewAll {
+    margin-top: 24px;
+}
+.ViewAll a {
+    display: inline-block;
+    padding: 12px 24px;
+    border: 1px solid white;
+    background-color: white;
+    color: #183b40;
+    border-radius: 6px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+.TrailRender {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 3em 7%;
+    gap: 2em;
+    max-width: 1200px;
+    margin: auto;
+}
+@media (max-width: 900px) {
+    .TrailRender {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 600px) {
+    .TrailRender {
+        grid-template-columns: 1fr;
+        padding: 2em 5%;
+    }
+}
