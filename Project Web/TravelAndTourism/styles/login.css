@@ -1,0 +1,125 @@
+.LoginSection {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+}
+.LoginCard {
+    width: 100%;
+    max-width: 440px;
+    background-color: white;
+    padding: 40px 36px;
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e5e7eb;
+    text-align: center;
+}
+.LoginTag {
+    display: inline-block;
+    color: #c92c1d;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+.LoginCard h1 {
+    font-size: 28px;
+    font-weight: 800;
+    color: #183b40;
+    margin-bottom: 10px;
+}
+.LoginCard > p {
+    font-size: 14px;
+    color: #6b7280;
+    line-height: 1.6;
+    margin-bottom: 28px;
+}
+.LoginForm {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+.FormGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.FormGroup label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #183b40;
+}
+.FormGroup input {
+    padding: 12px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    color: #111827;
+    transition: 0.2s;
+}
+.FormGroup input:focus {
+    outline: none;
+    border-color: #183b40;
+    box-shadow: 0 0 0 3px rgba(24, 59, 64, 0.12);
+}
+.FormOptions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+}
+.RememberMe {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #4b5563;
+    cursor: pointer;
+}
+.ForgotLink {
+    color: #183b40;
+    font-weight: 600;
+}
+.ForgotLink:hover {
+    text-decoration: underline;
+}
+.LoginSubmit {
+    margin-top: 6px;
+    padding: 14px;
+    background-color: #e33828;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.LoginSubmit:hover {
+    background-color: #c92c1d;
+    transform: translateY(-2px);
+}
+.SignupPrompt {
+    margin-top: 24px !important;
+    margin-bottom: 0 !important;
+    font-size: 14px;
+    color: #4b5563;
+}
+.SignupPrompt a {
+    color: #183b40;
+    font-weight: 700;
+}
+.SignupPrompt a:hover {
+    text-decoration: underline;
+}
+@media (max-width: 480px) {
+    .LoginCard {
+        padding: 30px 22px;
+    }
+    .LoginCard h1 {
+        font-size: 24px;
+    }
+}

@@ -1,0 +1,205 @@
+.ArticleWrapper {
+    max-width: 1040px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 36px 5% 80px;
+}
+.ArticleTopNav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+.BackLink {
+    display: inline-flex;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 700;
+    color: #183b40;
+    transition: 0.2s;
+}
+.BackLink:hover {
+    color: #e33828;
+}
+.QuickJump {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.QuickJump a {
+    padding: 7px 14px;
+    background-color: white;
+    border: 1px solid #d1d5db;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #183b40;
+    transition: 0.2s;
+}
+.QuickJump a:hover {
+    background-color: #183b40;
+    border-color: #183b40;
+    color: white;
+}
+.ArticleMain {
+    background-color: white;
+    border-radius: 16px;
+    padding: 48px 56px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e5e7eb;
+    margin-bottom: 44px;
+    scroll-margin-top: 24px;
+}
+.ArticleMain:last-child {
+    margin-bottom: 0;
+}
+.ArticleHeader {
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto 32px;
+}
+.ArticleCategory {
+    display: inline-block;
+    color: #c92c1d;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+.ArticleHeader h1 {
+    font-size: 36px;
+    font-weight: 800;
+    color: #183b40;
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+.ArticleHeader h2 {
+    font-size: 30px;
+    font-weight: 800;
+    color: #183b40;
+    line-height: 1.25;
+    margin-bottom: 14px;
+}
+.ArticleSubtitle {
+    font-size: 17px;
+    color: #4b5563;
+    line-height: 1.65;
+    margin-bottom: 20px;
+}
+.ArticleMeta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 14px;
+    color: #6b7280;
+}
+.ArticleMeta strong {
+    color: #183b40;
+}
+.ArticleHeroImage {
+    margin-bottom: 36px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+.ArticleHeroImage img {
+    width: 100%;
+    max-height: 460px;
+    object-fit: cover;
+    display: block;
+}
+.ArticleBody {
+    max-width: 740px;
+    margin: 0 auto;
+    color: #374151;
+    font-size: 16px;
+    line-height: 1.8;
+}
+.ArticleBody p {
+    margin-bottom: 22px;
+}
+.ArticleBody p:last-child,
+.ArticleBody ul:last-child {
+    margin-bottom: 0;
+}
+.ArticleBody h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #183b40;
+    margin: 34px 0 14px;
+}
+.ArticleBody ul {
+    margin: 0 0 24px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.ArticleBody li strong {
+    color: #183b40;
+}
+.ArticleQuote {
+    margin: 30px 0;
+    padding: 22px 26px;
+    background-color: #f3f7f8;
+    border-left: 4px solid #e33828;
+    border-radius: 0 10px 10px 0;
+    font-size: 17px;
+    font-weight: 600;
+    color: #183b40;
+    line-height: 1.6;
+}
+.ArticleCTA {
+    max-width: 740px;
+    margin: 44px auto 0;
+    padding: 28px 32px;
+    background-color: #142f35;
+    color: white;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+.ArticleCTA h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+.ArticleCTA p {
+    font-size: 14px;
+    color: #cbd5e1;
+    line-height: 1.5;
+}
+.CTAButton {
+    padding: 13px 22px;
+    background-color: #e33828;
+    color: white;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+.CTAButton:hover {
+    background-color: #c92c1d;
+    transform: translateY(-2px);
+}
+@media (max-width: 768px) {
+    .ArticleMain {
+        padding: 32px 22px;
+    }
+    .ArticleHeader h1 {
+        font-size: 28px;
+    }
+    .ArticleHeader h2 {
+        font-size: 24px;
+    }
+    .ArticleCTA {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

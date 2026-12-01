@@ -1,0 +1,271 @@
+.PageInfo span {
+    color: #e33828;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+.BookingSection {
+    padding: 50px 7% 80px;
+    max-width: 1250px;
+    width: 100%;
+    margin: 0 auto;
+}
+.BookingContainer {
+    display: grid;
+    grid-template-columns: 1.7fr 1fr;
+    gap: 35px;
+    align-items: start;
+}
+.BookingForm {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e2e8f0;
+}
+.BookingForm h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #183b40;
+    margin-bottom: 6px;
+}
+.FormSubtitle {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 28px;
+}
+.SectionDividerTitle {
+    margin-top: 32px;
+    padding-top: 26px;
+    border-top: 1px solid #eee;
+    margin-bottom: 22px !important;
+}
+.FormRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.FormGroup {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+.FormGroup label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #183b40;
+    margin-bottom: 8px;
+}
+.FormGroup input,
+.FormGroup select,
+.FormGroup textarea {
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    font-size: 15px;
+    color: #111827;
+    background-color: #f8fafc;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 13px 15px;
+    transition: border-color 0.25s, box-shadow 0.25s, background-color 0.25s;
+    outline: none;
+}
+.FormGroup input:focus,
+.FormGroup select:focus,
+.FormGroup textarea:focus {
+    background-color: #ffffff;
+    border-color: #183b40;
+    box-shadow: 0 0 0 3px rgba(24, 59, 64, 0.12);
+}
+.FormGroup textarea {
+    resize: vertical;
+}
+.FormActions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    gap: 15px;
+}
+.BackButton {
+    font-size: 15px;
+    font-weight: 700;
+    color: #183b40;
+    padding: 13px 22px;
+    border: 1.5px solid #183b40;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+.BackButton:hover {
+    background-color: #183b40;
+    color: #ffffff;
+}
+.SubmitButton {
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    display: inline-block;
+    padding: 14px 32px;
+    background-color: #e33828;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.SubmitButton:hover {
+    background-color: #c92c1d;
+    transform: translateY(-2px);
+}
+.SidebarCard {
+    background-color: #183b40;
+    color: #ffffff;
+    padding: 35px 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+.SidebarCard .Badge {
+    display: inline-block;
+    background-color: rgba(227, 203, 164, 0.18);
+    color: #e3cba4;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    margin-bottom: 16px;
+}
+.SidebarCard h3 {
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+.IncludedList {
+    list-style: none;
+    padding: 0;
+}
+.IncludedList li {
+    position: relative;
+    padding-left: 24px;
+    margin-bottom: 13px;
+    font-size: 14.5px;
+    color: #e2e8f0;
+    line-height: 1.5;
+}
+.IncludedList li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #e3cba4;
+    font-weight: 800;
+}
+.SidebarDivider {
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.14);
+    margin: 25px 0;
+}
+.HelpBox h4 {
+    font-size: 17px;
+    color: #e3cba4;
+    margin-bottom: 10px;
+}
+.HelpBox p {
+    font-size: 14px;
+    color: #cbd5e1;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+.HelpContact {
+    font-weight: 600;
+    color: #ffffff !important;
+    margin-bottom: 6px !important;
+}
+.ConfirmationMessage {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(18, 24, 29, 0.75);
+    backdrop-filter: blur(6px);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 999;
+}
+.ConfirmationMessage:target {
+    display: flex;
+}
+.ConfirmationBox {
+    background-color: #ffffff;
+    max-width: 460px;
+    width: 100%;
+    padding: 40px 30px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+.CheckIcon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #e3f4e8;
+    color: #34834b;
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+.ConfirmationBox h3 {
+    font-size: 24px;
+    color: #183b40;
+    margin-bottom: 12px;
+}
+.ConfirmationBox p {
+    font-size: 15px;
+    color: #4b5563;
+    line-height: 1.6;
+    margin-bottom: 26px;
+}.FooterBookBtn {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 10px 18px;
+    background-color: #e33828;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+.FooterBookBtn:hover {
+    background-color: #c92c1d;
+    transform: translateY(-2px);
+}
+@media (max-width: 900px) {
+    .BookingContainer {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 600px) {
+    .BookingSection {
+        padding: 35px 5% 60px;
+    }
+
+    .BookingForm {
+        padding: 26px 20px;
+    }
+
+    .FormRow {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .FormActions {
+        flex-direction: column-reverse;
+    }
+
+    .BackButton,
+    .SubmitButton {
+        width: 100%;
+        text-align: center;
+    }
+}
